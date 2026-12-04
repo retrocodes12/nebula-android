@@ -14,8 +14,8 @@ android {
         // would also need the old JAR signature and much more; on 25 the newer Java date classes come from desugaring
         minSdk = 25
         targetSdk = 34
-        versionCode = 143
-        versionName = "1.117.0"
+        versionCode = 144
+        versionName = "1.118.0-beta.1"
         // arm only: every phone and TV box Nebula runs on is arm64 or armv7, and libtorrent's native
         // library is the only thing here with a processor. On anything else the engine reports itself
         // unavailable and P2P streams stay hidden (P2p.available).
