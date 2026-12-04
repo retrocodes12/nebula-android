@@ -197,12 +197,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           APK=$(find app/build/outputs/apk/release -name '*.apk' | head -1)
-          cp "$APK" Nebula-1.117.0.apk
+          cp "$APK" Nebula-1.118.0.apk
           cp "$APK" Nebula.apk
-          gh release delete v1.117.0 -y --cleanup-tag 2>/dev/null || true
-          gh release create v1.117.0 Nebula-1.117.0.apk Nebula.apk \
-            --title "Nebula (Android phone + TV) v1.117.0" \
-            --notes "Settings opens on a search and five groups: You (your account, who's watching, watch party, friends), Look (appearance, home), Watch (playback, streams, add-ons), Services (tracking, support) and System (show every option, advanced, updates, privacy). Each row has a coloured icon and one line on what it holds. Tracking has a page of its own, and your party name is on the Watch party page."
+          gh release delete v1.118.0 -y --cleanup-tag 2>/dev/null || true
+          gh release create v1.118.0 Nebula-1.118.0.apk Nebula.apk \
+            --title "Nebula (Android phone + TV) v1.118.0" \
+            --notes "Nebula now installs on Android 7.1, so Fire OS 6 devices (the 2018 Fire TV Stick 4K and the first Fire TV Cube) can run it. Before, they said there was a problem parsing the package. Fire OS 5 sticks and the newer Vega OS sticks still cannot install it. On Android 7.1 picture in picture is not offered, and Allow notifications opens the app's info page."
 
       # the early build (see the top of this file): a pre-release of its own, only its versioned APK, never Nebula.apk
       - name: Publish early build (pre-release)
